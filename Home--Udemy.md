@@ -142,3 +142,6 @@ qa click academy
 Abosulte xpath :
 
 Selenium 
+---
+Hanlding static elements :+1: 
+ Select s =new Select()
