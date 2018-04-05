@@ -51,12 +51,21 @@ $x("//input[contains(@type,'pass')]")
 
 ---
 
+
 qa click academy 
 
 Abosulte xpath :
 
 Selenium 
 
+("//section/div/div/div/div/ul/li[2][@id='tablist1-tab2']")
+
+xpath
+
+("//*[@id='tablist1-tab1']/following-sibling::li[1]")
+parent traverse
+
+("//*[@id='tablist1-tab1']/parent::ul")
 
 --
 
